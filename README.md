@@ -17,7 +17,7 @@ A complete Library Management System with Node.js backend, MySQL database, and v
 ## 📋 Prerequisites
 
 - **Node.js** (v14 or higher) - [Download](https://nodejs.org/)
-- **MySQL** (v5.7 or higher) - [Download](https://dev.mysql.com/downloads/mysql/)
+- **MySQL** (v8.4 or higher) - [Download](https://dev.mysql.com/downloads/mysql/)
 - **npm** (comes with Node.js)
 
 ## 🛠️ Installation & Setup
